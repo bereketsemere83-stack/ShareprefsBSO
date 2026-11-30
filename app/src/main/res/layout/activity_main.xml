@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+android:id="@+id/mainLayout"
+xmlns:app="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray"
+    android:gravity="center"
+    android:orientation="horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <Button
+        android:id="@+id/redBTN"
+        android:layout_width="80dp"
+        android:layout_height="48dp"
+        android:layout_margin="4dp"
+        android:text="Red"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:Background="@color/red" />
+
+    <Button
+        android:id="@+id/greenBTN"
+        android:layout_width="90dp"
+        android:layout_height="48dp"
+        android:layout_margin="4dp"
+        android:text="Green"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:Background="@color/green" />
+
+    <Button
+        android:id="@+id/blueBTN"
+        android:layout_width="100dp"
+        android:layout_height="48dp"
+        android:layout_margin="4dp"
+        android:text="Blue"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:Background="@color/blue" />
+
+</LinearLayout>
